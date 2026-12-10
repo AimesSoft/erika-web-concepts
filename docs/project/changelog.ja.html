@@ -12,7 +12,7 @@
 <div class="layout">
 
 <aside>
-  <div class="brand"><a href="../../index.html"><span class="n">liberika</span><span class="v">v0.3.8</span></a></div>
+  <div class="brand"><a href="../../index.html"><span class="n">liberika</span><span class="v">v0.3.9</span></a></div>
   <p class="brand-sub">埋め込み可能な再生カーネル · 開発者ドキュメント</p>
   <div class="language-switch" role="group" aria-label="言語"><a href="changelog.html" hreflang="zh-CN" lang="zh-CN" title="中文" aria-label="中文">中</a><a href="changelog.en.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a><a href="changelog.ja.html" hreflang="ja" lang="ja" title="日本語" aria-label="日本語" aria-current="page">日</a></div>
   <nav>
@@ -53,7 +53,7 @@
       <li><a href="../reference/capi-json.ja.html">JSON bridge</a></li>
     </ul>
   </nav>
-  <p class="side-foot">liberika v0.3.8<br>MPL-2.0 · github.com/AimesSoft/liberika</p>
+  <p class="side-foot">liberika v0.3.9<br>MPL-2.0 · github.com/AimesSoft/liberika</p>
 </aside>
 
 <main>
@@ -64,9 +64,14 @@
   <p class="lead">ホストに表示される変更をバージョンごとにリストします。ロールバックされたアイテムはここにはリストされません。完全な履歴はリポジトリのルートから始まります <code>CHANGELOG.md</code> が勝つだろう。 0.1.3 以前 breaking change 記事の最後にある概要を参照してください。</p>
 
   <ul class="meta-strip">
-    <li>現在の <b>0.3.8</b></li>
-    <li>公開する <b>2026-11-20</b></li>
+    <li>現在の <b>0.3.9</b></li>
+    <li>公開日 <b>2026-12-10</b></li>
   </ul>
+
+  <section id="v039">
+    <h2>0.3.9 · 2026-12-10<a class="anchor" href="#v039">#</a></h2>
+    <ul class="body"><li>Windows：デコードと描画に使う GPU をホストが選べます（erika_graphics_adapters_json、erika_set_preferred_adapter_luid、Flutter の graphicsAdapters() と setPreferredGraphicsAdapter()）。GPU デバイスが失われると D3D11 はデバイスを作り直し、アルファ合成面の白い点滅と COLR 絵文字弾幕の上ずれを修正しました。</li><li>HTTP ソース：Int32 を超える有界 Range を拒否するオリジン（dandanplay のリモートメディアライブラリなど）でも 2 GiB を超えてシークできます。音声先行量はローカルと同じ 120 ms です。メディアの終了や差し替えで進行中のオープンを中断します（erika_cold_open_cancellation_interrupt）。</li><li>ブラウザー：WebGPU レンダラーが FSR、ArtCNN、Anime4K、カスタムシェーダーを GPU コンピュートで実行し、非対応時は WebGL2 に戻ります。Player.create に workerURL を追加し、弾幕はキャンバス全体に表示されます。</li><li>インターフェース：Flutter・OHPM・Web・C ABI JSON を統一し、Windows の Flutter で invokeJson、getDiagnosticsSnapshot、getLogs、弾幕付きスクリーンショットに対応しました。</li><li>音声と HDR：TrueHD など短いフレームの音声がアンダーランしなくなり、1 nit 未満のマスタリングピークでトーンマッピングが無効になることはなくなりました。HDR10 はマスタリングメタデータを保持します。</li><li>wgpu：幅の広い字幕ビットマップを複数のテクスチャに分け、クラッシュしなくなりました。</li><li>配布：pub.dev と SwiftPM は 0.3.9、OHPM の 0.3.9 は審査中、npm は 0.3.8 のままです。</li></ul><p><a href="https://github.com/AimesSoft/liberika/releases/tag/v0.3.9">すべての変更</a></p>
+  </section>
 
   <section id="v038">
     <h2>0.3.8 · 2026-11-20<a class="anchor" href="#v038">#</a></h2>

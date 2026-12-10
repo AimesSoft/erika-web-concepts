@@ -4,7 +4,7 @@ app.siteContent = {
     name: 'liberika',
     kana: '古戸ヱリカ',
     descriptor: 'Playback Kernel',
-    version: 'v0.3.8',
+    version: 'v0.3.9',
     repoUrl: 'https://github.com/AimesSoft/liberika',
   },
   navigation: [
@@ -69,7 +69,7 @@ app.siteContent = {
         label: '预编译产物',
         language: 'SHELL',
         code: `# github.com/AimesSoft/liberika/releases
-erika-swift-core-0.3.8.xcframework.zip
+erika-swift-core-0.3.9.xcframework.zip
 erika-capi-macos-universal.zip
 erika-capi-windows-x64.zip
 erika-capi-android.zip
@@ -78,11 +78,11 @@ erika-capi-linux-x64-bundled.zip
 erika-capi-linux-arm64-bundled.zip
 erika-capi-linux-x64-system.zip
 erika-capi-linux-arm64-system.zip
-liberika-web-0.3.8.zip`,
+liberika-web-0.3.9.zip`,
         note: 'C ABI 归档包含 erika.h、许可证与 MANIFEST.txt；Swift 使用 XCFramework。',
         action: {
           label: '查看 GitHub Releases',
-          url: 'https://github.com/AimesSoft/liberika/releases/tag/v0.3.8',
+          url: 'https://github.com/AimesSoft/liberika/releases/tag/v0.3.9',
         },
       },
       {
@@ -97,7 +97,7 @@ await player.play();
 
 // 放入 Widget 树
 ErikaVideoView(player: player)`,
-        note: 'pub.dev 0.3.8 已发布：flutter pub add erika_flutter:^0.3.8。',
+        note: 'pub.dev 0.3.9 已发布：flutter pub add erika_flutter:^0.3.9。',
       },
       {
         id: 'swift',
@@ -108,7 +108,7 @@ ErikaVideoView(player: player)`,
 let player = try ErikaPlayer()
 try player.open("https://example.com/video.mp4")
 try player.play()`,
-        note: 'SwiftPM 0.3.8：在 Xcode 中添加 https://github.com/AimesSoft/liberika-swift',
+        note: 'SwiftPM 0.3.9：在 Xcode 中添加 https://github.com/AimesSoft/liberika-swift',
         action: {
           label: '查看 Swift 接入指南',
           url: 'docs/guide/swift.html',
@@ -123,7 +123,7 @@ try player.play()`,
 const player = new ErikaPlayer();
 player.open('https://example.com/video.mp4');
 player.play();`,
-        note: 'OHPM 0.3.8 已公开：ohpm install erika@0.3.8。原生表面与帧调度示例收录在接入指南。',
+        note: 'OHPM 0.3.8 已公开：ohpm install erika@0.3.8（0.3.9 正在审核）。原生表面与帧调度示例收录在接入指南。',
         action: {
           label: '查看 OpenHarmony 接入指南',
           url: 'docs/guide/openharmony.html',
@@ -142,7 +142,7 @@ playButton.onclick = () => player.play();
 
 // 卸载时释放播放器
 // await player.destroy();`,
-        note: 'npm 包 @aimessoft/liberika-web 0.3.8 已发布，Vite 等打包器无需配置；也可下载 liberika-web-0.3.8.zip 自行托管。在线演示：liberika.aimes-soft.com/demo/',
+        note: 'npm 包 @aimessoft/liberika-web 0.3.8 已发布，Vite 等打包器无需配置；也可下载 liberika-web-0.3.9.zip 自行托管。在线演示：liberika.aimes-soft.com/demo/',
         action: {
           label: '查看 Web 接入与在线演示',
           url: 'docs/guide/web.html',
@@ -157,7 +157,7 @@ playButton.onclick = () => player.play();
 let player = Player::new(PlayerConfig::default());
 player.open(MediaRequest::new("/path/to/video.mp4"))?;
 player.play()?;`,
-        note: 'Cargo.toml: erika = { git = "https://github.com/AimesSoft/liberika", tag = "v0.3.8" }',
+        note: 'Cargo.toml: erika = { git = "https://github.com/AimesSoft/liberika", tag = "v0.3.9" }',
       },
       {
         id: 'c-api',

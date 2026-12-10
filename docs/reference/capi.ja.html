@@ -12,7 +12,7 @@
 <div class="layout">
 
 <aside>
-  <div class="brand"><a href="../../index.html"><span class="n">liberika</span><span class="v">v0.3.8</span></a></div>
+  <div class="brand"><a href="../../index.html"><span class="n">liberika</span><span class="v">v0.3.9</span></a></div>
   <p class="brand-sub">埋め込み可能な再生カーネル · 開発者ドキュメント</p>
   <div class="language-switch" role="group" aria-label="言語"><a href="capi.html" hreflang="zh-CN" lang="zh-CN" title="中文" aria-label="中文">中</a><a href="capi.en.html" hreflang="en" lang="en" title="English" aria-label="English">EN</a><a href="capi.ja.html" hreflang="ja" lang="ja" title="日本語" aria-label="日本語" aria-current="page">日</a></div>
   <nav>
@@ -53,7 +53,7 @@
       <li><a href="capi-json.ja.html">JSON bridge</a></li>
     </ul>
   </nav>
-  <p class="side-foot">liberika v0.3.8<br>MPL-2.0 · github.com/AimesSoft/liberika</p>
+  <p class="side-foot">liberika v0.3.9<br>MPL-2.0 · github.com/AimesSoft/liberika</p>
 </aside>
 
 <main>
@@ -159,7 +159,7 @@
       <li><code>ErikaHandle</code> — pull モデルのハンドル。</li>
       <li><code>ErikaPresenterHandle</code> — push モデルのハンドル。</li>
       <li><code>ErikaFrameExportSession</code> — 独立したフレーム エクスポート セッション ハンドル。</li>
-      <li><code>ErikaColdOpenCancellation</code> — オープンをキャンセルするための 1 回限りのチケット（0.3.8、実験的）。</li>
+      <li><code>ErikaColdOpenCancellation</code> — オープンをキャンセルするための 1 回限りのチケット（0.3.9、実験的）。</li>
     </ul>
     <h3>構造</h3>
     <div class="tw">
@@ -706,11 +706,11 @@ typedef struct ErikaExternalTextureInfo {
   uint8_t device_uuid[16];
   uint8_t driver_uuid[16];
 } ErikaExternalTextureInfo;</pre></div>
-    <p>テクスチャフレームは presenter より長く保持できます。使用側 GPU の処理とインポートした別名が終了してから release してください。get_info のハンドルは借用です。Metal は GPU 利用中の独立 retain が可能です。Vulkan OPAQUE_FD はインポート前に dup し（0 も有効）、デバイス・ドライバー UUID と属性を一致させ、専用アロケーションをインポートします。読み込み前に旧レイアウト GENERAL で EXTERNAL からキュー所有権を取得します。読み取り専用、UNORM 格納の sRGB 符号化 RGBA です。 <a href="https://github.com/AimesSoft/liberika/blob/v0.3.8/docs/external_textures.ja.md">liberika テクスチャガイド</a>.</p>
+    <p>テクスチャフレームは presenter より長く保持できます。使用側 GPU の処理とインポートした別名が終了してから release してください。get_info のハンドルは借用です。Metal は GPU 利用中の独立 retain が可能です。Vulkan OPAQUE_FD はインポート前に dup し（0 も有効）、デバイス・ドライバー UUID と属性を一致させ、専用アロケーションをインポートします。読み込み前に旧レイアウト GENERAL で EXTERNAL からキュー所有権を取得します。読み取り専用、UNORM 格納の sRGB 符号化 RGBA です。 <a href="https://github.com/AimesSoft/liberika/blob/v0.3.9/docs/external_textures.ja.md">liberika テクスチャガイド</a>.</p>
   </section>
 
   <section id="cancellable-open">
-    <h2>キャンセル可能なオープン · 0.3.8（実験的）<a class="anchor" href="#cancellable-open">#</a></h2>
+    <h2>キャンセル可能なオープン · 0.3.9（実験的）<a class="anchor" href="#cancellable-open">#</a></h2>
     <p><code>ErikaColdOpenCancellation</code> は 1 回限りのキャンセル用チケットで、Presenter のポインターを保持しません。接続中または再試行待ちの同期オープンを別スレッドから中止できます。<a href="capi-presenter.ja.html#erika_presenter_open_with_options_cancellable">erika_presenter_open_with_options_cancellable</a> と組み合わせて使います。</p>
     <div class="api" id="erika_open_validate"><p class="sig"><b>ErikaStatus erika_open_validate</b>(const char *uri, const ErikaOpenOptions *options)</p><p class="desc">URI が空でなく <code>ErikaOpenOptions</code> が有効な場合に <code>ErikaStatus::Ok</code> を返します。Presenter を借用せず、チケットも消費しないため、進行中のオープンを置き換える前に新しい引数を検証できます。文字列は NUL 終端の有効な C 文字列である必要があります。</p></div>
     <div class="api" id="erika_cold_open_cancellation_create"><p class="sig"><b>ErikaColdOpenCancellation *erika_cold_open_cancellation_create</b>(void)</p><p class="desc">キャンセル用チケットを作成します。オープンごとに新しいチケットを使います。</p></div>
@@ -724,7 +724,7 @@ typedef struct ErikaExternalTextureInfo {
   </section>
 
   <footer class="doc-foot">
-    <span>liberika <b>v0.3.8</b></span>
+    <span>liberika <b>v0.3.9</b></span>
     <span>Section <b>Reference</b></span>
     <span>License <b>MPL-2.0</b></span>
   </footer>
