@@ -50,7 +50,7 @@ CSS。交互增强统一走 `docs/docs.js`（代码块复制按钮等）。
 - 版本号、安装与下载按 liberika v0.3.9 更新（2026-12-10），更新日志保留旧版历史；接口与功能正文仍以 v0.3.8 核对。
 - C ABI 共 125 个导出函数、50 个类型；82 个 Presenter 函数、23 个
   Handle 函数，另有 20 个通用/独立入口。0.3.8 新增的 5 个函数是实验性的可取消打开。
-- 截至 2026-12-10，Flutter（pub.dev）和 SwiftPM 的 0.3.9 已公开；OHPM 的 0.3.9 已上传、正在审核（公开最新为 0.3.8）；npm 仍为 0.3.8，0.3.9 待 npm Trusted Publisher 配置后发布。
+- 截至 2026-12-10，Flutter（pub.dev）和 SwiftPM 的 0.3.9 已公开；OHPM 的 0.3.9 已上传、正在审核（公开最新为 0.3.8）；npm 的 0.3.9 已发布（Trusted Publisher 需勾选 Allow npm publish）。
 - JSON bridge 共 56 个方法，支持 listMethods 发现、日志、章节和帧导出。
 - Web 通过 npm 的 @aimessoft/liberika-web 与 @aimessoft/liberika-web-nofont（0.3.8，2026-11-26 首次发布），以及
   liberika-web-0.3.8.zip 与 liberika-web-nofont-0.3.8.zip 分发；ZIP 另含演示页。npm 的自动发布要等 liberika

@@ -142,7 +142,7 @@ playButton.onclick = () => player.play();
 
 // 卸载时释放播放器
 // await player.destroy();`,
-        note: 'npm 包 @aimessoft/liberika-web 0.3.8 已发布，Vite 等打包器无需配置；也可下载 liberika-web-0.3.9.zip 自行托管。在线演示：liberika.aimes-soft.com/demo/',
+        note: 'npm 包 @aimessoft/liberika-web 0.3.9 已发布，Vite 等打包器无需配置；也可下载 liberika-web-0.3.9.zip 自行托管。在线演示：liberika.aimes-soft.com/demo/',
         action: {
           label: '查看 Web 接入与在线演示',
           url: 'docs/guide/web.html',
